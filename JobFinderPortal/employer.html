@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employer Dashboard</title>
+    <link rel="stylesheet" href="./employeer.css">
+    <link rel="icon" href="./images/job-search icon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="nav">
+        <div class="div1">
+        <img src="./images/job-search icon.png" alt="Logo" id="img">
+        <h2>Employer Dashboard</h2>
+        </div>
+        <ul class="ul">
+            <li><a href="./employer.html">Home</a></li>
+            <li><a href="./login.html">Logout</a></li>
+            <li><a href="./login.html"><i class="fa-solid fa-circle-user"></i></a></li>
+        </ul>
+    </div>
+
+    <div class="job-form">
+        <h2>Add New Job</h2>
+        <form id="addJobForm">
+            <label for="companyName">Company Name</label>
+            <input type="text" id="companyName" placeholder="Enter Company Name" required>
+
+            <label for="role">Role</label>
+            <input type="text" id="role" placeholder="Enter Job Role" required>
+
+            <label for="experience">Experience</label>
+            <input type="text" id="experience" placeholder="e.g. 2-5 years" required>
+
+            <label for="remote">Remote</label>
+            <input type="text" id="remote" placeholder="Yes / No" required>
+
+            <label for="package">Package</label>
+            <input type="text" id="package" placeholder="e.g. 6 LPA" required>
+
+            <label for="location">Location</label>
+            <input type="text" id="location" placeholder="Enter Location" required>
+
+            <label for="applyLink">Application Link</label>
+            <input type="text" id="applyLink" placeholder="Enter Link" required>
+
+            <button type="submit" class="btn">Add Job</button>
+        </form>
+    </div>
+
+    <!-- Modal for success message -->
+    <div id="jobAddedModal" class="modal">
+        <div class="modal-content">
+            <p>Job added successfully!</p>
+            <button id="closeJobModal">OK</button>
+        </div>
+    </div>
+
+    <script src="./employer.js"></script>
+</body>
+</html>

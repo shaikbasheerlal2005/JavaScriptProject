@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forgot Password</title>
+    <link rel="stylesheet" href="./forgot.css">
+    <link rel="icon" href="./images/job-search icon.png">
+</head>
+<body>
+    <div class="forgot-box">
+        <h2>Reset Password</h2>
+
+        <form onsubmit="resetPassword(event)">
+            <div class="field">
+                <label for="email">Enter Registered Email</label>
+                <input type="email" id="email" placeholder="Enter Email" required>
+            </div>
+
+            <div class="field">
+                <label for="newpass">New Password</label>
+                <input type="password" id="newpass" placeholder="New Password" required>
+            </div>
+
+            <div class="field">
+                <label for="confirmpass">Confirm Password</label>
+                <input type="password" id="confirmpass" placeholder="Confirm Password" required>
+            </div>
+
+            <button type="submit">Update Password</button>
+        </form>
+
+        <!-- Inline message box -->
+        <div id="message" class="message"></div>
+
+        <p class="back">
+            <a href="./login.html">← Back to Login</a>
+        </p>
+    </div>
+
+    <script src="./forgot.js"></script>
+</body>
+</html>

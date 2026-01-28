@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="./login.css">
+    <link rel="icon" href="./images/job-search icon.png">
+</head>
+<body>
+
+    <div class="login-box">
+        <form onsubmit="logindata(event)">
+            <h2>Welcome to Login Page</h2>
+
+            <div class="field">
+                <label for="email1">Enter Email</label>
+                <input type="email" id="email1" placeholder="Enter Email" required>
+            </div>
+
+            <div class="field">
+                <label for="pass1">Enter Password</label>
+                <input type="password" id="pass1" placeholder="Enter Password" required>
+                <p class="forgot">
+                    <a href="./forgot.html">Forgot Password?</a>
+                </p>
+            </div>
+
+            <div class="field">
+                <label for="role1">Select Role</label>
+                <select id="role1" required>
+                    <option value="">Select Role</option>
+                    <option value="jobseeker">JobSeeker</option>
+                    <option value="employer">Employer</option>
+                </select>
+            </div>
+
+            <button type="submit">Login</button>
+
+            <!-- Error message -->
+            <div id="error-msg" class="error-message"></div>
+        </form>
+
+        <p class="link">
+            <a href="./jobseeker.html?guest=true">Continue as Guest</a> |
+            New User?
+            <a href="./register.html">Register here</a>
+        </p>
+    </div>
+
+    <script src="./login.js"></script>
+</body>
+</html>

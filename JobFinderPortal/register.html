@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="./registers.css">
+    <link rel="icon" href="./images/job-search icon.png">
+</head>
+<body>
+    <div class="register-box">
+        <form onsubmit="save(event)">
+            <h2>Welcome to Registration Page</h2>
+
+            <label for="email2">Enter Email:</label>
+            <input type="email" id="email2" placeholder="Enter Email" required>
+
+            <label for="user2">Enter Username:</label>
+            <input type="text" id="user2" placeholder="Enter Username" required>
+
+            <label for="pass">Enter Password:</label>
+            <input type="password" id="pass" placeholder="Enter Password" required>
+
+            <label for="role">Select Role:</label>
+            <select id="role" required>
+                <option value="">Select Role</option>
+                <option value="Jobseeker">JobSeeker</option>
+                <option value="Employer">Employer</option>
+            </select>
+
+            <button type="submit">Register</button>
+
+            <!-- Error message -->
+            <div id="error-msg" class="error-message"></div>
+        </form>
+         <p class="link">
+            Already have an account? <a href="./login.html">Login here</a>
+        </p>
+    </div>
+
+    <script src="./register.js"></script>
+</body>
+</html>

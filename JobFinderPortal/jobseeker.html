@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job-Seeker Dashboard</title>
+    <link rel="stylesheet" href="jobseeker.css">
+    <link rel="icon" href="./images/job-search icon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="nav">
+        <div class="div2">
+            <img src="./images/job-search icon.png" alt="logo" id="img2">
+            <h2>JobSeeker Dashboard</h2>
+        </div>
+        <input type="search" placeholder="Search here" id="searchInput">
+        <ul class="ul">
+            <li><a href="./jobseeker.html">Home</a></li>
+            <li><a href="./About.html">About US</a></li>
+            <li><a href="./contact.html">Contact US</a></li>
+            <li><a href="./login.html">Logout</a></li>
+            <li><a href="./login.html"><i class="fa-solid fa-circle-user"></i></a></li>
+        </ul>
+        <i id="icon" class="fa-solid fa-bars"></i>
+    </div>
+    <div class="job-list" id="jobList"></div>
+    <div id="guestModal" class="modal">
+        <div class="modal-content">
+            <p>You need to login or register to apply for a job.</p>
+            <button id="loginBtn">Login</button>
+            <button id="closeBtn">Cancel</button>
+        </div>
+    </div>
+    <script src="jobseeker.js"></script>
+</body>
+</html>
